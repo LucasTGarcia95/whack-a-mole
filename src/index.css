@@ -1,9 +1,62 @@
-
 .hole {
-  background: url("/hole.png") no-repeat center/contain;
+  width: 100px;
+  height: 100px;
+  background-image: url("/hole.png");
+  background-size: cover;
+  position: relative;
 }
 
 .mole {
+  width: 100px;
+  height: 100px;
   background-image: url("/mole.png");
+  background-size: cover;
+  cursor: pointer;
+  position: absolute;
+  top: 0;
+  left: 0;
 }
 
+.welcome-screen {
+  text-align: center;
+  padding: 2rem;
+}
+
+.play-button {
+  font-size: 1.5rem;
+  padding: 0.5rem 1.5rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.game-screen {
+  text-align: center;
+  padding: 1rem;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.restart-button {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.holes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.game-over {
+  margin-top: 2rem;
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
